@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>Scheduler</title>
+		<link rel="stylesheet" href="css/styles.css" />
+		<script src="app.js" defer></script>
+		<script src="https://code.jquery.com/jquery-3.7.1.slim.min.js" crossorigin="anonymous"></script>
+		<link rel="stylesheet" href="css/datepicker.material.css">
+		<script src="datepicker.js"></script></script>
+		<script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.19/index.global.min.js"></script>
+	</head>
+	<body>
+		<div class="container">
+			<h1>Scheduler</h1>
+			<div id="calendar"></div>
+			<div id="error"></div>
+			<div class="input-group">
+				<label for="event-input">New event:</label>
+				<input type="text" id="event-input" placeholder="Enter event title" required />
+				<button id="add-event-btn">Add Event</button>
+			</div>
+			<div id="events">
+				<h2>Events</h2>
+				<div id="no-events">No events.</div>
+				<div id="event-list"></div>
+			</div>
+		</div>
+	</body>
+</html>
